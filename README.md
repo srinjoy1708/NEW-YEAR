@@ -4,7 +4,7 @@ A responsive, no-build romantic New Year experience. Open `index.html` directly 
 
 ## Personalise it
 
-Edit `config.js` to change the name, New Year, message sequence, timeline memories, promise, photo path, music paths, and final message. Keep your image and audio files in the project directory. The opening track plays through sections 01–03; the second track starts at section 04 and loops until the final page opens. If the browser blocks autoplay, the opening track starts on the first tap or click. The photo reveal keeps its editable placeholder when no photo path is set.
+Edit `config.js` to change the name, New Year, message sequence, timeline memories, promise, photo path, music paths, and final message. Keep your image and audio files in the project directory. The opening track plays through sections 01–03; the second track starts at section 04 and loops through the final page. If the browser blocks autoplay, the opening track starts on the first tap or click. The photo reveal keeps its editable placeholder when no photo path is set.
 
 ## Sections
 
