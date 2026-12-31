@@ -11,11 +11,11 @@ window.LOVE_CONFIG = {
 With Love, Yours Kuchupuuu`
   ],
   memories: [
-    { date: "THE BEGINNING", title: "Our first meeting", description: "[Add where you met, or what you first noticed about her.]" },
-    { date: "A LITTLE LATER", title: "Our first conversation", description: "[Add what you talked about, or how it made you feel.]" },
-    { date: "A DAY TO KEEP", title: "Our favourite memory", description: "[Add a moment you both still smile about.]" },
-    { date: "CLOSE TO MY HEART", title: "Our most special day", description: "[Add the date and why it means so much.]" },
-    { date: "FOREVER WITH ME", title: "A moment I will never forget", description: "[Add one last memory you want to hold on to.]" }
+    { date: "27/02/26 · THE BEGINNING", title: "The day we became us", description: "" },
+    { date: "24/07/26 · A LITTLE LATER", title: "Our first meeting", description: "" },
+    { date: "08/09/26 & 26/09/26 · A DAY TO KEEP", title: "Our favourite memory", description: "Kumartuli date" },
+    { date: "12/09/26 · CLOSE TO MY HEART", title: "Our most special day", description: "Our first kiss" },
+    { date: "01/11/26 · FOREVER WITH ME", title: "A moment I will never forget", description: "Just you and me at IEM bus stand, you resting your head on my shoulders with full of trust." }
   ],
   promise: "[INSERT YOUR PERSONAL PROMISE HERE]",
   photo: "", // Example: "assets/our-photo.jpg". Leave blank to show the placeholder.
