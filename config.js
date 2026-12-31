@@ -19,7 +19,8 @@ With Love, Yours Kuchupuuu`
   ],
   promise: "[INSERT YOUR PERSONAL PROMISE HERE]",
   photo: "", // Example: "assets/our-photo.jpg". Leave blank to show the placeholder.
-  music: "assets/romantic-music.mp3", // Repeats from the beginning when the track ends.
+  music: "assets/new-year-opening.mp3", // Plays during sections 01–03.
+  transitionMusic: "assets/romantic-music.mp3", // Replaces the opening song from section 04 onward.
   finalMessage: "[YOUR FINAL LOVE MESSAGE]",
   heartMessages: ["You make ordinary days feel like something worth celebrating. ♥", "My favourite place will always be wherever you are. ✨", "If I get another year with you, I already have everything. ♥"]
 };
