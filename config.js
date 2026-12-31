@@ -1,6 +1,6 @@
 /* Edit this file to personalise the experience. Add your photo and music files inside this project. */
 window.LOVE_CONFIG = {
-  herName: "Beautiful", // Her name or nickname
+  herName: "Indra", // Her name or nickname
   newYear: "2027",
   messages: ["[YOUR FIRST MESSAGE]", "[YOUR SECOND MESSAGE]", "[YOUR THIRD MESSAGE]", "[YOUR FOURTH MESSAGE]", "[YOUR FINAL MESSAGE]"],
   memories: [
