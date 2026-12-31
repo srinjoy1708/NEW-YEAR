@@ -1,7 +1,7 @@
 /* Edit this file to personalise the experience. Add your photo and music files inside this project. */
 window.LOVE_CONFIG = {
   herName: "Beautiful", // Her name or nickname
-  newYear: "2026",
+  newYear: "2027",
   messages: ["[YOUR FIRST MESSAGE]", "[YOUR SECOND MESSAGE]", "[YOUR THIRD MESSAGE]", "[YOUR FOURTH MESSAGE]", "[YOUR FINAL MESSAGE]"],
   memories: [
     { date: "THE BEGINNING", title: "Our first meeting", description: "[Add where you met, or what you first noticed about her.]" },
@@ -12,7 +12,8 @@ window.LOVE_CONFIG = {
   ],
   promise: "[INSERT YOUR PERSONAL PROMISE HERE]",
   photo: "", // Example: "assets/our-photo.jpg". Leave blank to show the placeholder.
-  music: "assets/romantic-music.mp3", // Starts only after the music control is clicked.
+  music: "assets/romantic-music.mp3", // Repeats from the beginning when the track ends.
   finalMessage: "[YOUR FINAL LOVE MESSAGE]",
   heartMessages: ["You make ordinary days feel like something worth celebrating. ♥", "My favourite place will always be wherever you are. ✨", "If I get another year with you, I already have everything. ♥"]
 };
+
