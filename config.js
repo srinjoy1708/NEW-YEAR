@@ -18,10 +18,10 @@ With Love, Yours Kuchupuuu`
     { date: "01/11/26 · FOREVER WITH ME", title: "A moment I will never forget", description: "Just you and me at IEM bus stand, you resting your head on my shoulders with full of trust." }
   ],
   promise: "Will love you like your bf, will scold you like your mother, will take care of you like your father and will irritate you like your cousin and be fully yours",
-  photo: "", // Example: "assets/our-photo.jpg". Leave blank to show the placeholder.
+  photo: "assets/our-photo.jpg",
   music: "assets/new-year-opening.mp3", // Plays during sections 01–03.
   transitionMusic: "assets/romantic-music.mp3", // Replaces the opening song from section 04 onward.
-  finalMessage: "[YOUR FINAL LOVE MESSAGE]",
+  finalMessage: "FOREVER YOURS BABU",
   heartMessages: ["You make ordinary days feel like something worth celebrating. ♥", "My favourite place will always be wherever you are. ✨", "If I get another year with you, I already have everything. ♥"]
 };
 
