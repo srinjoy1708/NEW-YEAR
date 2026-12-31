@@ -6,3 +6,5 @@
 
 /* Keep the full portrait visible in the final photo reveal. */
 .photo-image{aspect-ratio:auto;min-height:0;background:#11131b}.photo-image img{width:auto;height:auto;max-width:100%;max-height:70svh;object-fit:contain}
+
+.wordmark-for{transform:translateY(-2px);line-height:1}
