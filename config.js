@@ -17,7 +17,7 @@ With Love, Yours Kuchupuuu`
     { date: "12/09/26 · CLOSE TO MY HEART", title: "Our most special day", description: "Our first kiss" },
     { date: "01/11/26 · FOREVER WITH ME", title: "A moment I will never forget", description: "Just you and me at IEM bus stand, you resting your head on my shoulders with full of trust." }
   ],
-  promise: "[INSERT YOUR PERSONAL PROMISE HERE]",
+  promise: "Will love you like your bf, will scold you like your mother, will take care of you like your father and will irritate you like your cousin and be fully yours",
   photo: "", // Example: "assets/our-photo.jpg". Leave blank to show the placeholder.
   music: "assets/new-year-opening.mp3", // Plays during sections 01–03.
   transitionMusic: "assets/romantic-music.mp3", // Replaces the opening song from section 04 onward.
